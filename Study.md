@@ -6,8 +6,10 @@
 
 <p align = "center">
 <img src = "https://backlog.com/git-tutorial/kr/img/post/stepup/capture_stepup1_1_1.png" alt = "text"/>
-사진 출처 : [블로그](https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html)
 </p>
+
+<p align = "center">
+사진 출처 : [블로그](https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html)</p>
 
 ### Commit Conventions
 
