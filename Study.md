@@ -6,6 +6,8 @@
 
 <center><img src = "https://backlog.com/git-tutorial/kr/img/post/stepup/capture_stepup1_1_1.png"></center>
 
+사진 출처 : [블로그](https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html)
+
 ### Commit Conventions
 
 - 더 좋은 커밋 로그 가독성
