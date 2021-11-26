@@ -4,9 +4,10 @@
 
 여러 개발자들이 동시에 다양한 작업을 할 수 있게 만들어 주는 기능이다. 각자 독립적인 작업 영역(저장소) 안에서 마음대로 소스코드를 변경할 수 있다. 이렇게 **분리된 작업 영역에서 변경된 내용은 나중에 원래의 버전과 비교해서 하나의 새로운 버전으로 만들어 낼 수 있다.**
 
-<center><img src = "https://backlog.com/git-tutorial/kr/img/post/stepup/capture_stepup1_1_1.png"></center>
-
+<p align = "center">
+<img src = "https://backlog.com/git-tutorial/kr/img/post/stepup/capture_stepup1_1_1.png" alt = "text"/>
 사진 출처 : [블로그](https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html)
+</p>
 
 ### Commit Conventions
 
