@@ -1,5 +1,0 @@
-- [1, 2, 3, 4, 5, 6, 7, 8, 9] → 겹치지 않게 3자리 숫자 (랜덤 함수 이용)
-- 숫자 확인 → check 메소드 → 어떻게 depth 3을 안넘기게?
-    - ballCount, strikeCount 구분 어떻게 지을 것인지?
-- 출력 → 숫자를 다맞추지 못했을 때, 다 맞췄을 때 구분??
-- 잘못된 값 입력 → IllegalArgumentException → try catch? 예외 class 만들 것인지
