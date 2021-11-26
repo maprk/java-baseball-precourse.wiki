@@ -9,7 +9,7 @@
 </p>
 
 <p align = "center">
-사진 출처 : [블로그](https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html)</p>
+사진 출처 : https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html</p>
 
 ### Commit Conventions
 
